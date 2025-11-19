@@ -1,0 +1,5 @@
+{
+  "name": "Nilover’s Studio",
+  "description": "An AI-powered image generation tool to restyle product images. Upload a product photo, a style reference, and select lighting and camera angles to create stunning new visuals with the Nano Banana model.",
+  "requestFramePermissions": []
+}
